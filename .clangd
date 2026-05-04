@@ -1,0 +1,7 @@
+# .clangd - Clangd配置文件（C/C++通用，含详细注释）
+
+# 编译选项 - 控制代码如何被编译和分析
+CompileFlags:
+  # C++默认选项
+  Add:
+    - -std=c++2a          # 使用C++20标准
